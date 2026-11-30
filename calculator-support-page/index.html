@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Calculator: Many Themes Support</title>
+  <meta name="description" content="Support, FAQ and contact information for the Simple Calculator: Many Themes app.">
+  <style>
+    :root {
+      --bg: #f7f7f8; --card: #ffffff; --text: #1d1d1f; --muted: #6e6e73;
+      --accent: #ff9500; --border: #e5e5ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #000000; --card: #1c1c1e; --text: #f5f5f7; --muted: #a1a1a6; --border: #2c2c2e; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+    header { text-align: center; margin-bottom: 40px; }
+    .icon {
+      width: 72px; height: 72px; border-radius: 16px; margin: 0 auto 16px;
+      background: var(--accent); color: #fff; display: grid; place-items: center;
+      font-size: 36px; font-weight: 600;
+    }
+    h1 { font-size: 32px; margin: 0 0 8px; }
+    h2 { font-size: 20px; margin: 0 0 12px; }
+    h3 { font-size: 16px; margin: 20px 0 4px; }
+    p { margin: 0 0 12px; }
+    .muted { color: var(--muted); }
+    section {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 24px; margin-bottom: 20px;
+    }
+    a { color: var(--accent); }
+    .button {
+      display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+      padding: 10px 20px; border-radius: 10px; font-weight: 600;
+    }
+    footer { text-align: center; font-size: 14px; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="icon" aria-hidden="true">=</div>
+      <h1>Simple Calculator: Many Themes</h1>
+      <p><strong>Support</strong></p>
+      <p class="muted">Help, answers and contact information for the Simple Calculator: Many Themes app.</p>
+    </header>
+
+    <section>
+      <h2>Contact us</h2>
+      <p>Have a question, found a bug, or want to suggest a feature? Send us an email and we'll get back to you as soon as we can, usually within 2 business days.</p>
+      <p><a class="button" href="mailto:rickgrade3@gmail.com?subject=Simple%20Calculator%3A%20Many%20Themes%20Support">Email Support</a></p>
+      <p class="muted">rickgrade3@gmail.com</p>
+      <p class="muted">When reporting a problem, please include your device model, iOS version, the app version (shown in the App Store), and the steps that cause the issue.</p>
+    </section>
+
+    <section>
+      <h2>Frequently asked questions</h2>
+
+      <h3>Does the app collect my data?</h3>
+      <p>No. All calculations happen on your device. See our <a href="../calculator-privacy-policy/">Privacy Policy</a> for details.</p>
+
+      <h3>Does the app need an internet connection?</h3>
+      <p>No. The calculator works fully offline.</p>
+
+      <h3>How do I clear the current calculation?</h3>
+      <p>Tap <strong>AC</strong> to clear everything, or <strong>C</strong> to clear only the last entry.</p>
+
+      <h3>Why does a result look slightly different from what I expected?</h3>
+      <p>Results are rounded for display. If you believe a result is incorrect, please email us the exact keys you pressed so we can investigate.</p>
+
+      <h3>How do I get a refund?</h3>
+      <p>Purchases are handled by Apple. You can request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    </section>
+
+    <footer class="muted">
+      <p><a href="../calculator-privacy-policy/">Privacy Policy</a></p>
+      <p>&copy; 2026 rickgrade3. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
